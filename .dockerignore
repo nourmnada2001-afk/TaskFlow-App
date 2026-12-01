@@ -1,0 +1,39 @@
+# Git & CI
+.git
+.gitignore
+.github
+
+# Documentation & local metadata
+docs
+README.md
+LICENSE
+Makefile
+docker-compose.yml
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Local databases & secrets
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
